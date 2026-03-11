@@ -63,4 +63,8 @@ public class Producto {
         }
         this.precio = precio;
     }
+    
+    public void duplicarPrecio(double precio) {
+    	precio = precio * 2;
+    }
 }
